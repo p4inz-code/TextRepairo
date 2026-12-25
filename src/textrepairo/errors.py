@@ -47,7 +47,7 @@ def public_message(exc: BaseException) -> str:
 def safe_user_file(path: object, suffixes: set[str], error: type[AppError], label: str) -> Path:
     """Check a file path that the user picked: absolute, an ordinary file, the right type.
 
-    Network-share paths (\\server\share, //server/share) are refused so a pick can never make the
+    Network-share paths (``\\\\server\\share``, //server/share) are refused so a pick can never make the
     computer contact another machine.
     """
     if not isinstance(path, (str, os.PathLike)):
