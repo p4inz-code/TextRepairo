@@ -57,7 +57,8 @@ def test_credit_line_is_consistent():
                                            for p in FILES if p.suffix in TEXT_SUFFIX and p != SELF)
 
 
-PRIVATE = [r"masteratharva", r"gmail\.com", r"[A-Za-z]:\\Users\\", r"/Users/[A-Za-z]", r"\\Admin\\",
+# The public contact address is the only Gmail address allowed.
+PRIVATE = [r"masteratharva", r"(?<!\batharva\.patil\.cg@)gmail\.com", r"[A-Za-z]:\\Users\\", r"/Users/[A-Za-z]", r"\\Admin\\",
            r"\.claude", r"Navi Mumbai", r"RTX ?4060"]
 
 
